@@ -23,7 +23,7 @@ Gradle과 라이브러리는 처음 실행할 때 자동으로 받아집니다.
 ### 2. 프로젝트 받기
 
 ```bash
-git clone https://github.com/boulee23/pickmeup-backend.git
+git clone https://github.com/DEPth-pickmeup/pickmeup-backend.git
 cd pickmeup-backend
 ```
 
@@ -35,13 +35,13 @@ cp .env.example .env
 
 `.env` 파일을 열고 비밀번호 두 개를 채웁니다. 내 컴퓨터에서만 쓰는 값이라 각자 자유롭게 정하면 됩니다. `$`나 `#`은 오류가 날 수 있으니 영문과 숫자만 사용해주세요.
 
-| 이름 | 설명 | 기본값 |
-|---|---|---|
-| `DB_PORT` | 내 컴퓨터에서 MySQL에 접속할 포트 | `3306` |
+| 이름 | 설명 | 기본값        |
+|---|---|------------|
+| `DB_PORT` | 내 컴퓨터에서 MySQL에 접속할 포트 | `3306`     |
 | `DB_NAME` | 데이터베이스 이름 | `pickmeup` |
 | `DB_USERNAME` | DB 사용자 이름 | `pickmeup` |
-| `DB_PASSWORD` | DB 사용자 비밀번호 | 직접 입력 |
-| `DB_ROOT_PASSWORD` | DB 관리자(root) 비밀번호 | 직접 입력 |
+| `DB_PASSWORD` | DB 사용자 비밀번호 | 직접 입력      |
+| `DB_ROOT_PASSWORD` | DB 관리자(root) 비밀번호 | 직접 입력      |
 
 > `.env`는 비밀번호가 들어 있어 깃에 올라가지 않게 주의해 주세요! 새 환경 변수를 추가했다면 `.env.example`에도 이름을 추가해 주세요.
 
